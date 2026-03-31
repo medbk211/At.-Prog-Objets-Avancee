@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@css/css/form.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.chefdepartement.OuvrirGroupeController">
+   <children>
+      <Label layoutX="123.0" layoutY="59.0" styleClass="Titre" stylesheets="@css/css/form.css" text="Ouvrir groupe">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Label>
+      <Label layoutX="56.0" layoutY="173.0" text="Niveau :" />
+      <RadioButton layoutX="134.0" layoutY="173.0" mnemonicParsing="false" text="L1" userData="L1">
+         <toggleGroup>
+            <ToggleGroup fx:id="niveau" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton layoutX="224.0" layoutY="173.0" mnemonicParsing="false" text="L3" toggleGroup="$niveau" userData="L3" />
+      <RadioButton layoutX="176.0" layoutY="173.0" mnemonicParsing="false" text="L2" toggleGroup="$niveau" userData="L2" />
+      <fx:define>
+       <ImageView fx:id="icoouvrir">
+          <Image url="@images/images/OuvrirGruppeIco.jpg">
+
+          </Image>
+      </ImageView>
+      </fx:define>
+       <Button layoutX="94.0" layoutY="248.0" mnemonicParsing="false" onAction="#creerGroupe" prefHeight="78.0" prefWidth="173.0" text="Ouvrir" textAlignment="RIGHT">
+         <font>
+            <Font size="36.0" />
+         </font></Button>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="436.0" layoutY="13.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/images/OuvrirGruppe.jpg" />
+         </image>
+      </ImageView>
+      <Button layoutX="313.0" layoutY="248.0" mnemonicParsing="false" onAction="#annuler" text="Annuler">
+         <font>
+            <Font size="36.0" />
+         </font>
+      </Button>
+      <Label layoutX="52.0" layoutY="212.0" text="nom du groupe" />
+      <TextField fx:id="tfnom" layoutX="151.0" layoutY="208.0" />
+      <Label layoutX="345.0" layoutY="212.0" text="option" />
+      <ComboBox fx:id="option" layoutX="399.0" layoutY="208.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>

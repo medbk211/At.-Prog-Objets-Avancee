@@ -1,0 +1,15 @@
+.root {
+    -fx-background-color:  #693d3d;
+}
+.label{
+    -fx-text-fill: #ba5536;
+    -fx-font-size:15;
+}
+.button{
+    -fx-text-fill: #46211a;
+}
+.Titre{
+    -fx-text-fill:  #46211a;
+    -fx-font-size:40;
+    -fx-font-weight:bold;
+}
